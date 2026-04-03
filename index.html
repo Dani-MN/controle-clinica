@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Controle de Clínica</title>
+
+    <link rel="shortcut icon" href="./src/img/dente.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn-uicons.flaticon.com/uicons-regular-rounded/css/uicons-regular-rounded.css">
+    <link rel="stylesheet" href="./src/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Controle de Clínica</h1>
+
+        <!-- DASHBOARD -->
+        <div id="dashboard">
+            <div class="card-mini">
+                👥 Duplas
+                <div id="totalDuplas">0</div>
+            </div>
+
+            <div class="card-mini">
+                🦷 Atendimentos
+                <div id="totalAtendimentos">0</div>
+            </div>
+        </div>
+
+        <!-- FORM -->
+        <div class="card" id="formAdd">
+            <h3>Adicionar Dupla</h3>
+            <input type="text" id="nomePaciente" placeholder="Nome completo">
+            <button class="add-btn" 
+            onclick="adicionarPaciente()">Adicionar</button>
+        </div>
+
+        <div id="listaPacientes"></div>
+    </div>
+
+    <script src="./src/script.js"></script>
+</body>
+
+</html>
